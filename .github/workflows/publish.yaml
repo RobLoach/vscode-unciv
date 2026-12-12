@@ -5,10 +5,20 @@ on:
     tags: ['*']
 
 jobs:
-  ovsx:
+  test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: 'npm' }
+      - run: npm ci
+      - run: npm test
+
+  ovsx:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: npm ci --omit=dev
@@ -17,9 +27,10 @@ jobs:
           OVSX_PAT: ${{ secrets.OVSX_PAT }}
 
   vsce:
+    needs: test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: npm ci --omit=dev
