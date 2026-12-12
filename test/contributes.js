@@ -15,7 +15,7 @@ for (const file of fs.readdirSync(path.join(root, 'schemas'))) {
     errors.push(`${file} is missing from jsonValidation`)
   }
   const json = name === 'TileSetConfig' ? 'TileSets/*.json' : `${name}.json`
-  if (!associations.some(a => a.endsWith(`jsons/${json}`))) {
+  if (!associations.some(a => a.startsWith("**/jsons/") && a.endsWith(`/${json}`))) {
     errors.push(`${json} is missing from files.associations`)
   }
 }
