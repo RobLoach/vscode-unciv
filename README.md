@@ -10,6 +10,7 @@
 - JSONC file association for Unciv files
 - Validation and Type Hinting
 - Unique autocompletes
+- Snippets for Buildings, Units, Techs, Nations and Policies (type `unciv-`)
 
 ## Installation
 

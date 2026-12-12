@@ -1,7 +1,7 @@
 {
   "Unciv Building": {
     "scope": "jsonc",
-    "prefix": "building",
+    "prefix": "unciv-building",
     "body": [
       "{",
       "    \"name\": \"${1:name}\",",
@@ -27,12 +27,83 @@
       "    \"hurryCostModifier\": ${21:0},",
       "    \"quote\": \"${22:}\",",
       "    \"uniques\": [${23:}],",
-      "    \"percentStatBonus\": {${25:}},",
-      "    \"greatPersonPoints\": {${26:}},",
-      "    \"specialistSlots\": {${27:}},",
-      "    \"civilopediaText\": [${28:}]",
+      "    \"percentStatBonus\": {${24:}},",
+      "    \"greatPersonPoints\": {${25:}},",
+      "    \"specialistSlots\": {${26:}},",
+      "    \"civilopediaText\": [${27:}]",
       "},"
     ],
     "description": "An individual Unciv Building."
+  },
+  "Unciv Unit": {
+    "scope": "jsonc",
+    "prefix": "unciv-unit",
+    "body": [
+      "{",
+      "    \"name\": \"${1:name}\",",
+      "    \"unitType\": \"${2:Sword}\",",
+      "    \"movement\": ${3:2},",
+      "    \"strength\": ${4:0},",
+      "    \"rangedStrength\": ${5:0},",
+      "    \"range\": ${6:2},",
+      "    \"cost\": ${7:0},",
+      "    \"requiredTech\": \"${8:}\",",
+      "    \"obsoleteTech\": \"${9:}\",",
+      "    \"upgradesTo\": \"${10:}\",",
+      "    \"uniqueTo\": \"${11:}\",",
+      "    \"replaces\": \"${12:}\",",
+      "    \"uniques\": [${13:}],",
+      "    \"promotions\": [${14:}],",
+      "    \"civilopediaText\": [${15:}]",
+      "},"
+    ],
+    "description": "An individual Unciv Unit."
+  },
+  "Unciv Tech": {
+    "scope": "jsonc",
+    "prefix": "unciv-tech",
+    "body": [
+      "{",
+      "    \"name\": \"${1:name}\",",
+      "    \"row\": ${2:1},",
+      "    \"cost\": ${3:0},",
+      "    \"prerequisites\": [${4:}],",
+      "    \"uniques\": [${5:}],",
+      "    \"quote\": \"${6:}\",",
+      "    \"civilopediaText\": [${7:}]",
+      "},"
+    ],
+    "description": "An individual Unciv Technology, within a column of Techs.json."
+  },
+  "Unciv Nation": {
+    "scope": "jsonc",
+    "prefix": "unciv-nation",
+    "body": [
+      "{",
+      "    \"name\": \"${1:name}\",",
+      "    \"leaderName\": \"${2:}\",",
+      "    \"adjective\": [\"${3:}\"],",
+      "    \"style\": \"${4:}\",",
+      "    \"outerColor\": [${5:255}, ${6:255}, ${7:255}],",
+      "    \"innerColor\": [${8:0}, ${9:0}, ${10:0}],",
+      "    \"uniqueName\": \"${11:}\",",
+      "    \"uniques\": [${12:}],",
+      "    \"cities\": [${13:}],",
+      "    \"civilopediaText\": [${14:}]",
+      "},"
+    ],
+    "description": "An individual Unciv Nation."
+  },
+  "Unciv Policy": {
+    "scope": "jsonc",
+    "prefix": "unciv-policy",
+    "body": [
+      "{",
+      "    \"name\": \"${1:name}\",",
+      "    \"uniques\": [${2:}],",
+      "    \"civilopediaText\": [${3:}]",
+      "},"
+    ],
+    "description": "An individual Unciv Policy, within a policy branch of Policies.json."
   }
 }
