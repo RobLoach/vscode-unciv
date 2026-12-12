@@ -16,7 +16,7 @@
     "build": "npx @vscode/vsce package",
     "postbuild": "code --install-extension *.vsix --force",
     "pub": "npx @vscode/vsce publish",
-    "test": "ajv compile -s \"schemas/*.schema.json\" -r schemas/refs/Uniques.schema.json -r schemas/refs/Priorities.schema.json -r schemas/refs/Color.schema.json -r schemas/refs/CivilopediaText.schema.json -r schemas/refs/Stats.schema.json",
+    "test": "ajv compile -s \"schemas/*.schema.json\" -r \"schemas/refs/*.schema.json\" && node test/contributes.js",
     "preupdate-schemas": "rm -rf unciv schemas",
     "update-schemas": "git clone https://github.com/yairm210/Unciv.git unciv --depth 2",
     "postupdate-schemas": "cp -rf unciv/docs/Modders/schemas schemas"
