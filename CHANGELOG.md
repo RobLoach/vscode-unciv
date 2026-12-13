@@ -4,6 +4,16 @@ All notable changes to the "unciv" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.0.6]
+
+- Sync schemas with upstream Unciv (Difficulties, ModOptions, TileSetConfig, VictoryTypes, Uniques)
+- Only associate Unciv files within `jsons/` folders, so unrelated files like `Units.json` are no longer affected
+- Support custom tilesets in `jsons/TileSets/`
+- Validate Unciv's built-in rulesets, like `jsons/Civ V - Gods & Kings/Units.json`
+- Add Unit, Tech, Nation and Policy snippets
+- Snippets now use the `unciv-` prefix, like `unciv-building`
+- Run tests before publishing
+
 ## [1.0.5]
 
 - Add `aiExchangeTechs` and correct Missile spelling by @SpacedOutChicken in [#16](https://github.com/RobLoach/vscode-unciv/pull/16)
